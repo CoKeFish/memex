@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El ícono de memex: una «m» gruesa en tinta, con el mismo trazo de contorno grueso de la app.
+     108x108 es el lienzo del ícono adaptable; la «m» queda dentro de la zona segura (66 del centro). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M33,70 V48 M33,52 A10.5,10.5 0 0 1 54,52 V70 M54,52 A10.5,10.5 0 0 1 75,52 V70"
+        android:strokeColor="#0D0E12"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

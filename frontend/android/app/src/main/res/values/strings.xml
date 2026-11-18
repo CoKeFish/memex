@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">memex</string>
+    <string name="title_activity_main">memex</string>
+    <!-- Cómo aparece memex en el menú Compartir de otras apps. -->
+    <string name="compartir_guardar">Guardar en memex</string>
+    <string name="package_name">com.memex.movil</string>
+    <string name="custom_url_scheme">com.memex.movil</string>
+    <!-- Canal de la notificación fija que Android exige mientras la ubicación corre atrás
+         (plugin @capacitor-community/background-geolocation). -->
+    <string name="capacitor_background_geolocation_notification_channel_name">Ubicación en segundo plano</string>
+</resources>

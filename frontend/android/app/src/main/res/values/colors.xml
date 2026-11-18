@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo del tema oscuro del panel: detrás del WebView y en las barras del sistema, para que
+         al arrancar y debajo de la barra de estado no se vea blanco. -->
+    <color name="memex_bg">#15161C</color>
+</resources>

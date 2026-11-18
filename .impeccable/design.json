@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-19T17:46:27+00:00",
+  "title": "Design System: memex · app de uso diario",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#e9edf3",
+        "tonalRamp": [
+          "#1b2431",
+          "#314159",
+          "#465e81",
+          "#5d7ba7",
+          "#859bbc",
+          "#acbcd2",
+          "#d1d9e6",
+          "#eef2f6"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Board White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "surface-soft": {
+        "role": "neutral",
+        "displayName": "Soft Panel",
+        "canonical": "#f4f6f9",
+        "tonalRamp": [
+          "#1b2431",
+          "#314159",
+          "#465e81",
+          "#5d7ba7",
+          "#859bbc",
+          "#adbcd2",
+          "#d1d9e6",
+          "#eef2f6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0d0e12",
+        "tonalRamp": [
+          "#20232c",
+          "#3a3e50",
+          "#535a73",
+          "#6e7696",
+          "#9198b0",
+          "#b5b9ca",
+          "#d6d8e1",
+          "#f0f1f4"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#4a4f5c",
+        "tonalRamp": [
+          "#22242a",
+          "#3d424c",
+          "#595f6e",
+          "#757c90",
+          "#969cab",
+          "#b8bcc6",
+          "#d7dadf",
+          "#f1f2f4"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Ink Outline",
+        "canonical": "#0d0e12",
+        "tonalRamp": [
+          "#20232c",
+          "#3a3e50",
+          "#535a73",
+          "#6e7696",
+          "#9198b0",
+          "#b5b9ca",
+          "#d6d8e1",
+          "#f0f1f4"
+        ]
+      },
+      "shadow": {
+        "role": "neutral",
+        "displayName": "Hard Shadow Ink",
+        "canonical": "#0d0e12",
+        "tonalRamp": [
+          "#20232c",
+          "#3a3e50",
+          "#535a73",
+          "#6e7696",
+          "#9198b0",
+          "#b5b9ca",
+          "#d6d8e1",
+          "#f0f1f4"
+        ]
+      },
+      "on-field": {
+        "role": "neutral",
+        "displayName": "On-field Ink",
+        "canonical": "#0d0e12",
+        "tonalRamp": [
+          "#20232c",
+          "#3a3e50",
+          "#535a73",
+          "#6e7696",
+          "#9198b0",
+          "#b5b9ca",
+          "#d6d8e1",
+          "#f0f1f4"
+        ]
+      },
+      "marquee-yellow": {
+        "role": "primary",
+        "displayName": "Marquee Yellow",
+        "canonical": "#ffd23f",
+        "tonalRamp": [
+          "#4c3b00",
+          "#8a6900",
+          "#c79800",
+          "#ffc405",
+          "#ffd342",
+          "#ffe180",
+          "#ffeeb8",
+          "#fff9e5"
+        ]
+      },
+      "overdue-coral": {
+        "role": "secondary",
+        "displayName": "Overdue Coral",
+        "canonical": "#ff6b57",
+        "tonalRamp": [
+          "#4c0900",
+          "#8a1000",
+          "#c71800",
+          "#ff2305",
+          "#ff5942",
+          "#ff8f80",
+          "#ffc0b8",
+          "#ffe9e5"
+        ]
+      },
+      "action-blue": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "#4f7cff",
+        "tonalRamp": [
+          "#00144c",
+          "#00238a",
+          "#0033c7",
+          "#0545ff",
+          "#4273ff",
+          "#80a0ff",
+          "#b8caff",
+          "#e5ecff"
+        ]
+      },
+      "done-green": {
+        "role": "secondary",
+        "displayName": "Done Green",
+        "canonical": "#3ccf8e",
+        "tonalRamp": [
+          "#0f3d29",
+          "#1b6e4a",
+          "#27a06a",
+          "#36ce8b",
+          "#68daa7",
+          "#99e6c4",
+          "#c6f1de",
+          "#ebfaf3"
+        ]
+      },
+      "notice-lilac": {
+        "role": "tertiary",
+        "displayName": "Notice Lilac",
+        "canonical": "#b9a2ff",
+        "tonalRamp": [
+          "#13004c",
+          "#22008a",
+          "#3100c7",
+          "#4305ff",
+          "#7142ff",
+          "#9f80ff",
+          "#c9b8ff",
+          "#ece5ff"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Cool Ground (dark theme)",
+        "canonical": "#14151b",
+        "tonalRamp": [
+          "#21222c",
+          "#3b3e4f",
+          "#555972",
+          "#6f7595",
+          "#9397af",
+          "#b6b8c9",
+          "#d6d8e1",
+          "#f0f1f4"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Board White (dark theme)",
+        "canonical": "#1f2129",
+        "tonalRamp": [
+          "#21232c",
+          "#3b3f4e",
+          "#565b71",
+          "#717893",
+          "#9499ae",
+          "#b6bac8",
+          "#d6d8e0",
+          "#f0f1f4"
+        ]
+      },
+      "surface-soft-dark": {
+        "role": "neutral",
+        "displayName": "Soft Panel (dark theme)",
+        "canonical": "#272a34",
+        "tonalRamp": [
+          "#21232c",
+          "#3b404f",
+          "#555c72",
+          "#707894",
+          "#9399ae",
+          "#b6bac8",
+          "#d6d9e0",
+          "#f0f1f4"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark theme)",
+        "canonical": "#f1f2f6",
+        "tonalRamp": [
+          "#1e212f",
+          "#363c54",
+          "#4e5679",
+          "#67729d",
+          "#8c94b5",
+          "#b1b7cd",
+          "#d4d7e3",
+          "#eff1f5"
+        ]
+      },
+      "ink-muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted Ink (dark theme)",
+        "canonical": "#b3b8c5",
+        "tonalRamp": [
+          "#21242b",
+          "#3c414e",
+          "#565e71",
+          "#717b93",
+          "#949bad",
+          "#b7bbc8",
+          "#d7d9e0",
+          "#f1f1f4"
+        ]
+      },
+      "overdue-coral-dark": {
+        "role": "secondary",
+        "displayName": "Overdue Coral (dark theme)",
+        "canonical": "#ff7a66",
+        "tonalRamp": [
+          "#4c0a00",
+          "#8a1200",
+          "#c71a00",
+          "#ff2605",
+          "#ff5b42",
+          "#ff9080",
+          "#ffc1b8",
+          "#ffe9e5"
+        ]
+      },
+      "action-blue-dark": {
+        "role": "primary",
+        "displayName": "Action Blue (dark theme)",
+        "canonical": "#7d9dff",
+        "tonalRamp": [
+          "#00134c",
+          "#00228a",
+          "#0031c7",
+          "#0543ff",
+          "#4271ff",
+          "#809fff",
+          "#b8c9ff",
+          "#e5ecff"
+        ]
+      },
+      "done-green-dark": {
+        "role": "secondary",
+        "displayName": "Done Green (dark theme)",
+        "canonical": "#4fdc9c",
+        "tonalRamp": [
+          "#0d4029",
+          "#177349",
+          "#21a66a",
+          "#2fd68a",
+          "#62e0a6",
+          "#95eac3",
+          "#c3f3dd",
+          "#eafbf3"
+        ]
+      },
+      "notice-lilac-dark": {
+        "role": "tertiary",
+        "displayName": "Notice Lilac (dark theme)",
+        "canonical": "#c3b0ff",
+        "tonalRamp": [
+          "#12004c",
+          "#21008a",
+          "#3000c7",
+          "#4105ff",
+          "#7042ff",
+          "#9e80ff",
+          "#c9b8ff",
+          "#ece5ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Day-of-month numeral in the Hoy date block; condensed, one per screen."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles; the Hoy date line at 26px."
+      },
+      "time": {
+        "displayName": "Time",
+        "purpose": "Start times in the board's time column; leave-at 22px, now 16px, money 18 to 28px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Main line of every row (event, task, payment)."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Buttons, tabs, section links, the day summary."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Secondary lines in Muted Ink and form labels."
+      },
+      "label-chip": {
+        "displayName": "Chip label",
+        "purpose": "Text inside pills; 12px for tab-bar labels and badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "box",
+        "value": "4px 4px 0 var(--c-sombra)",
+        "purpose": "Every box: lists, day board, date block, summaries, segmented controls."
+      },
+      {
+        "name": "button-rest",
+        "value": "3px 3px 0 var(--c-sombra)",
+        "purpose": "Buttons and checkboxes at rest."
+      },
+      {
+        "name": "button-hover",
+        "value": "4px 4px 0 var(--c-sombra)",
+        "purpose": "Hover, paired with translate(-1px, -1px)."
+      },
+      {
+        "name": "button-pressed",
+        "value": "0 0 0 var(--c-sombra)",
+        "purpose": "Press, paired with translate(3px, 3px): the button sinks."
+      },
+      {
+        "name": "field-focus",
+        "value": "3px 3px 0 var(--c-azul)",
+        "purpose": "Focused text inputs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "press",
+        "value": "90ms cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Button lift and sink (transform, box-shadow); off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Tabs move from the bottom bar to the top bar; the add button becomes labeled."
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Hoy splits into two columns."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Yellow add/save button; rests on a hard shadow and sinks when pressed.",
+      "html": "<button class=\"ds-btn-primary\">Guardar</button>",
+      "css": ".ds-btn-primary{border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;box-shadow:3px 3px 0 var(--c-sombra, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;transition:transform 90ms cubic-bezier(0.2,0.8,0.2,1),box-shadow 90ms cubic-bezier(0.2,0.8,0.2,1);cursor:pointer;background:var(--c-amarillo, #ffd23f);color:#0d0e12;padding:12px 16px;font-size:17px;font-weight:900;min-width:220px;} .ds-btn-primary:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--c-sombra, #0d0e12);} .ds-btn-primary:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--c-sombra, #0d0e12);} .ds-btn-primary:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Action Button",
+      "kind": "button",
+      "refersTo": "button-action",
+      "description": "Blue confirming choice inside a row.",
+      "html": "<button class=\"ds-btn-action\">Ya lo pagué</button>",
+      "css": ".ds-btn-action{border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;box-shadow:3px 3px 0 var(--c-sombra, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;transition:transform 90ms cubic-bezier(0.2,0.8,0.2,1),box-shadow 90ms cubic-bezier(0.2,0.8,0.2,1);cursor:pointer;background:var(--c-azul, #4f7cff);color:#0d0e12;height:44px;padding:0 20px;font-size:15px;font-weight:800;} .ds-btn-action:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--c-sombra, #0d0e12);} .ds-btn-action:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--c-sombra, #0d0e12);} .ds-btn-action:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White alternative choice, retry, load more.",
+      "html": "<button class=\"ds-btn-secondary\">No aplica</button>",
+      "css": ".ds-btn-secondary{border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;box-shadow:3px 3px 0 var(--c-sombra, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;transition:transform 90ms cubic-bezier(0.2,0.8,0.2,1),box-shadow 90ms cubic-bezier(0.2,0.8,0.2,1);cursor:pointer;background:var(--c-sup, #ffffff);color:var(--c-tinta, #0d0e12);height:44px;padding:0 20px;font-size:15px;font-weight:700;} .ds-btn-secondary:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--c-sombra, #0d0e12);} .ds-btn-secondary:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--c-sombra, #0d0e12);} .ds-btn-secondary:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "48px outlined field; focus adds a blue hard shadow.",
+      "html": "<input class=\"ds-input\" placeholder=\"¿Qué hay que hacer?\">",
+      "css": ".ds-input{height:48px;width:280px;border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;background:var(--c-sup, #ffffff);color:var(--c-tinta, #0d0e12);padding:0 12px;font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;font-size:17px;font-weight:500;outline:none;caret-color:var(--c-azul, #4f7cff);} .ds-input:focus-visible{box-shadow:3px 3px 0 var(--c-azul, #4f7cff);outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Date Chips",
+      "kind": "chip",
+      "refersTo": "chip-active",
+      "description": "Pill shortcuts in the add sheet; the active one is yellow.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip ds-chip-on\" aria-pressed=\"true\">Hoy</button><button class=\"ds-chip\">Mañana</button><button class=\"ds-chip\">En una semana</button></div>",
+      "css": ".ds-chips{display:flex;gap:8px;font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;} .ds-chip{height:36px;border:2px solid var(--c-borde, #0d0e12);border-radius:9999px;background:var(--c-sup, #ffffff);color:var(--c-tinta, #0d0e12);padding:0 12px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background-color 150ms;} .ds-chip:hover{background:var(--c-suave, #f4f6f9);} .ds-chip-on,.ds-chip-on:hover{background:var(--c-amarillo, #ffd23f);color:#0d0e12;} .ds-chip:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Deadline Pills",
+      "kind": "chip",
+      "refersTo": "pill-overdue",
+      "description": "Coral overdue, yellow today, white for later dates and neutral states.",
+      "html": "<div class=\"ds-pills\"><span class=\"ds-pill ds-pill-late\">Atrasada 3 días</span><span class=\"ds-pill ds-pill-today\">Hoy</span><span class=\"ds-pill\">Jueves</span></div>",
+      "css": ".ds-pills{display:flex;gap:8px;font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;} .ds-pill{display:inline-flex;align-items:center;height:28px;border:2px solid var(--c-borde, #0d0e12);border-radius:9999px;background:var(--c-sup, #ffffff);color:var(--c-tinta, #0d0e12);padding:0 10px;font-size:13px;font-weight:700;} .ds-pill-late{background:var(--c-coral, #ff6b57);color:#0d0e12;} .ds-pill-today{background:var(--c-amarillo, #ffd23f);color:#0d0e12;}"
+    },
+    {
+      "name": "Bottom Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Phone navigation; the active tab is a blue outlined tile and the yellow add button sits in the middle.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab ds-tab-on\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/></svg>Hoy</a><a class=\"ds-tab\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/></svg>Agenda</a><button class=\"ds-add\" aria-label=\"Anotar\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></button><a class=\"ds-tab\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>Pendientes</a></nav>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;height:68px;width:360px;padding:6px 8px;background:var(--c-sup, #ffffff);border-top:2.5px solid var(--c-borde, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;} .ds-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid transparent;border-radius:6px;color:var(--c-tenue, #4a4f5c);font-size:12px;font-weight:700;text-decoration:none;} .ds-tab:hover{border-color:var(--c-borde, #0d0e12);} .ds-tab-on{border-color:var(--c-borde, #0d0e12);background:var(--c-azul, #4f7cff);color:#0d0e12;} .ds-tab:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;} .ds-add{border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;box-shadow:3px 3px 0 var(--c-sombra, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;transition:transform 90ms cubic-bezier(0.2,0.8,0.2,1),box-shadow 90ms cubic-bezier(0.2,0.8,0.2,1);cursor:pointer;margin:auto;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:var(--c-amarillo, #ffd23f);color:#0d0e12;} .ds-add:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--c-sombra, #0d0e12);} .ds-add:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--c-sombra, #0d0e12);} .ds-add:focus-visible{outline:3px solid var(--c-azul, #4f7cff);outline-offset:2px;}"
+    },
+    {
+      "name": "Showtime Board",
+      "kind": "custom",
+      "refersTo": "box",
+      "description": "Signature day schedule: condensed time column, yellow leave-at stub, coral now rule.",
+      "html": "<ol class=\"ds-board\"><li class=\"ds-row ds-stub\"><span class=\"ds-time ds-time-sm\">08:10</span><span class=\"ds-body\"><b>Salir</b> en bus</span></li><li class=\"ds-row\"><span class=\"ds-time\">09:00</span><span class=\"ds-body\"><b class=\"ds-title\">Evento de ejemplo</b><span class=\"ds-meta\">Lugar de ejemplo</span></span></li><li class=\"ds-row ds-now\"><span class=\"ds-time ds-time-xs\">10:42</span><span class=\"ds-body\"><b>Ahora</b></span></li><li class=\"ds-row\"><span class=\"ds-time\">14:00</span><span class=\"ds-body\"><b class=\"ds-title\">Otra cita</b><span class=\"ds-meta\">Otro lugar</span></span></li></ol>",
+      "css": ".ds-board{list-style:none;margin:0;padding:0;width:340px;border:2.5px solid var(--c-borde, #0d0e12);border-radius:6px;box-shadow:4px 4px 0 var(--c-sombra, #0d0e12);overflow:hidden;background:var(--c-sup, #ffffff);color:var(--c-tinta, #0d0e12);font-family:'Archivo Variable', ui-sans-serif, system-ui, sans-serif;} .ds-row{display:flex;} .ds-row+.ds-row{border-top:2px solid var(--c-borde, #0d0e12);} .ds-time{width:76px;flex-shrink:0;display:flex;align-items:center;justify-content:center;padding:12px 0;border-right:2px solid var(--c-borde, #0d0e12);font-size:28px;font-weight:800;line-height:1;font-stretch:72%;font-variation-settings:'wdth' 72;font-variant-numeric:tabular-nums;letter-spacing:-0.01em;} .ds-time-sm{font-size:22px;padding:10px 0;} .ds-time-xs{font-size:16px;padding:6px 0;} .ds-body{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:10px 16px;font-size:15px;} .ds-title{font-size:17px;} .ds-meta{font-size:14px;font-weight:500;color:var(--c-tenue, #4a4f5c);} .ds-stub{background:var(--c-amarillo, #ffd23f);color:#0d0e12;} .ds-now{background:var(--c-coral, #ff6b57);color:#0d0e12;} .ds-now .ds-body{font-size:14px;font-weight:800;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Showtime Board",
+    "overview": "The day is read like a cinema showtime board drawn in thick black outline. Big condensed times own the left edge of every schedule; everything else is a flat, saturated box with a hard offset shadow, sitting on a cool pale ground. The look is loud on purpose: the owner rejected washed-out, low-contrast, template-like renditions, so contrast is maximal and color is never decorative. Each field color is a word: yellow means today or now, coral means overdue or will not make it, blue means act here, green means done, lilac means a notice.\n\nDensity is calm and phone-first: one reading column, rows at least 44px tall, generous 28 to 32px between sections, and a bottom tab bar within thumb reach with the add button seated in the middle. On wide screens the tabs move to the top bar and Hoy splits into two columns. Buttons are physical: they rest on a 3px hard shadow, lift 1px on hover and sink fully into the page when pressed.\n\nDark theme keeps the same world inverted at the material level: deep ink ground, light outlines, and the hard shadow takes the outline color. Field colors stay saturated and text on a field stays dark ink in both themes.",
+    "keyCharacteristics": [
+      "Thick ink outline (2.5px) on every container, button and field; rows inside a box are divided by the same ink (2px).",
+      "Hard offset shadow, never blurred: 4px on boxes, 3px on buttons.",
+      "Flat saturated fields with semantic meaning, always with dark ink text on top.",
+      "One variable family, Archivo: condensed width for times, numerals and money; normal width for words.",
+      "Times and dates as the anchor of the schedule, in a fixed left column."
+    ],
+    "rules": [
+      {
+        "name": "The Field Means Something Rule",
+        "body": "A saturated field is only used for its meaning (yellow today/now, coral overdue, blue action, green done, lilac notice). Anything without one of those meanings sits on Board White.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink on Color Rule",
+        "body": "Text on a colored field is always On-field Ink, in both themes. Never white text on a field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numbers Go Condensed Rule",
+        "body": "Every time, date numeral, count and amount uses the condensed width with tabular figures. Words never do, except the short \"Todo el día\" cell that shares the time column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Labels, tabs and buttons are plain sentence case Spanish. No all-caps tracked micro-labels in this world.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hard Shadow Rule",
+        "body": "Shadows are solid offsets with zero blur, in the outline color (blue only for focused inputs). A soft or blurred shadow does not belong in this world.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sink on Press Rule",
+        "body": "Buttons move 90ms on `cubic-bezier(0.2, 0.8, 0.2, 1)`: up 1px on hover, down into the shadow on press. Under reduced motion they stay still.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** outline every box, button, field and pill in ink (2.5px for boxes, buttons and fields; 2px for pills, dividers and inner edges).",
+      "**Do** use the hard offset shadow (4px boxes, 3px buttons) in the outline color, with zero blur.",
+      "**Do** put On-field Ink text on every saturated field, in both themes.",
+      "**Do** set times, the day numeral, counts and money in condensed Archivo with tabular figures; set words at normal width.",
+      "**Do** reserve each field color for its meaning: yellow today/now, coral overdue, blue action, green done, lilac notice.",
+      "**Do** keep rows at least 44px tall and keep the add button reachable in the bottom bar on phone."
+    ],
+    "donts": [
+      "**Don't** use blurred, soft or tinted ambient shadows; depth here is the hard offset only.",
+      "**Don't** put white text on a colored field, or use a field color as decoration with no meaning.",
+      "**Don't** use thin 1px hairline borders or borderless floating cards; the edge is the world.",
+      "**Don't** add all-caps tracked micro-labels above titles; section titles stand on their own.",
+      "**Don't** borrow the console's tokens (IBM Plex, amber brand, shadcn neutrals, grid-paper background) inside `/app`."
+    ]
+  }
+}
